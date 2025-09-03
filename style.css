@@ -1,0 +1,367 @@
+body {
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+}
+
+.top-bar {
+    max-width: 100%;
+    background-color: #fdd800;
+    padding: 2%;
+    position: relative;
+}
+
+.contact-info {
+    position: absolute;
+    top: 3%;
+    right: 3%;
+    color: #3d0e91;
+
+}
+
+.fullimage {
+    background: url(img/0/top-banner.png) no-repeat;
+    min-height: 80vh;
+    background-size: cover;
+}
+
+.context {
+    padding-top: 8%;
+    font-size: 5em;
+    color: #3d0e91;
+    max-width: 40%;
+}
+
+.knowmore {
+    background-color: #fdd800;
+    text-decoration: none;
+    font-size: 3em;
+    color: black;
+    padding: 10px 40px;
+    border-radius: 50px;
+    box-shadow: 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+@media screen and (max-width:768px) {
+    .contact-info {
+        display: none;
+    }
+
+    .scolage-logo {
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .fullimage {
+        background: none;
+        height: 0;
+
+    }
+
+    .context {
+        font-size: 3em;
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .knowmore {
+        font-size: 2em;
+        margin-left: 25%;
+        margin-right: 25%;
+
+    }
+
+    .mobile-image {
+        background-image: url(img/0/top-banner-mobile.png);
+        height: 100vh;
+        background-repeat: no-repeat;
+        background-size: contain;
+        margin: 0 5%;
+        margin-top: -70%;
+    }
+
+
+
+}
+
+.section-2 {
+    background: url(img/doodle.png) no-repeat;
+    height: auto;
+}
+
+.home-logo {
+    display: flex;
+    justify-content: center;
+}
+
+.home-logo-1 {
+    padding-top: 5%;
+    opacity: 0.4;
+}
+
+.information {
+
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    font-weight: bold;
+    line-height: 4em;
+}
+
+.info1 {
+    font-size: 3em;
+    color: #3d0e91;
+
+}
+
+.info1 span {
+    color: #fdd800;
+}
+
+#grad1 {
+    height:10px;
+    width: 4%;
+    background-image: linear-gradient(to right, #3d0e91, yellow);
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom:2%;
+}
+
+#grad1 p {
+    display: none;
+}
+.info2{
+    font-size:2em;
+     margin: 0 auto;
+    text-align: center;
+    width:50%;
+    line-height:1em;
+    
+}
+.yellow-box-1,.yellow-box-2{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap:20px;
+  margin-top:20px;
+  
+}
+.box{
+  background-color: #fdd800;
+  text-align: center;
+  padding: 20px;
+  width:25%;
+}
+.sentence{
+    width:60%;
+    font-size:20px;
+    margin: 0 auto;
+    text-align: center;
+}
+.register-now{
+   
+    background-color:#3d0e91;
+    color:#fdd800;
+    width:30%;
+    border-radius:20px;
+    
+}
+.button-type{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding:50px;
+  text-align: center;
+}
+.button-type button{
+  background-color:#6A1B9A;
+  border-radius: 13px;
+  color:#fdd800;
+  padding: 13px;
+  border: none;
+  padding:20px 50px;
+  font-size:20px;
+}
+.scolage{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap:10px;
+  margin-top:20px;
+  text-align: center;
+  background-image: linear-gradient(to bottom,white,#a682cc);
+}
+.scolage-heading{
+  font-size: 36px;
+  font-weight: bold;
+  color: #5f259f;
+  
+}
+.board-info {
+  font-family: "Italic, bold, sans-serif";
+  font-size:30px;
+  margin: 0 auto;
+  text-align: center;
+  max-width:30%;
+  margin-bottom:2%;
+
+}
+.paragraph{
+  font-size: 25px;
+  margin: 0 auto;
+  text-align: center;
+  max-width:50%;
+  color: #5f259f;
+  margin-bottom:2%;
+
+}
+.templates,.templates1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap:20px;
+  margin-top:20px;
+
+}
+.inner-template{
+  text-align: center;
+  padding: 10px;
+}
+@media screen and (max-width:768px) {
+    .section-2{
+        margin-top:-45%;
+    }
+     .yellow-box-1{
+        display:flex;
+        flex-direction:column;
+        
+    }
+    .yellow-box-2{
+        display:flex;
+        flex-direction:column;
+    }
+    .box{
+        width:100%;
+    }
+     .board-info{
+        max-width:100%;
+    }
+    .paragraph{
+        max-width:100%;
+    }
+    .templates {
+        display:flex;
+        flex-direction:column;
+    }
+    .templates1{
+        display:flex;
+        flex-direction:column;
+    }
+
+
+
+}
+.section-3{
+    background: url(img/doodle.png) no-repeat;
+    height: 100vh;
+}
+.scolage-work{
+  font-size: 36px;
+  font-weight: bold;
+  color: #5f259f;
+  margin: 0 auto;
+    text-align: center;
+}
+.simple-steps{
+font-size:30px;
+  margin: 0 auto;
+  text-align: center;
+
+  margin-bottom:1%;
+}
+.card{
+   display:flex;
+   justify-content:center;
+  
+}
+
+.head{
+    background-color:#d6bcf1;
+    max-height:180px;
+    margin-top:8%;
+    padding:5px 10px;
+    width:30%;
+   
+}
+.search-college{
+    text-align: left;
+    color:#5f259f;
+    font-size:30px;
+}
+.browse-through{
+    font-size:25px;
+    text-align:left;
+    max-width:80%;
+}
+.card-1{
+   display:flex;
+   justify-content:center;
+   flex-direction:row-reverse;
+  
+}
+.head-1{
+    background-color:#fdd800;
+    max-height:180px;
+    margin-top:8%;
+    padding:5px 10px;
+    width:30%;
+}
+.ellipse{
+    background-image: linear-gradient(to bottom,white,#a682cc);
+    
+    display:flex;
+    justify-content: space-between;
+    margin-top:10%;
+}
+.ellipse-1{
+    max-width:80%;
+    margin: 0 auto;
+  text-align: center;
+}
+.ellipse-image img{
+    background-color:#5f259f;
+    border-radius:50%;
+    padding:20px;
+    margin: 0 auto;
+  text-align: center;
+  max-width:80%;
+    
+}
+.ellipse-info-1{
+    font-size:30px;
+    margin: 0 auto;
+  text-align: center;
+  max-width:100%;
+    
+}
+.ellipse-info-2{
+    font-size:20px;
+    color:#5f259f;
+     margin: 0 auto;
+  text-align: center;
+  max-width:70%;
+  margin-bottom:15%;
+}
+.ellipse-content{
+    max-width:70%;
+    display:flex;
+    margin: 0 auto;
+  text-align: center;
+}
+
+
+
+
+
+
