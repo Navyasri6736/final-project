@@ -1,367 +1,541 @@
+
 body {
-    margin: 0;
-    padding: 0;
-    max-width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family:"neo sans pro black" ;
+  src: url("/fonts/359095660-neosansproblack.OTF");
+}
+@font-face {
+  font-family:"neo sans pro black it" ;
+  src: url("/fonts/359095666-neosansproblackit.OTF");
+}
+@font-face {
+  font-family:"neo sans pro bold" ;
+  src: url("fonts/359095669-neosansprobold.OTF");
+}
+@font-face {
+  font-family:"neo sans pro bold it" ;
+  src: url("fonts/359095674-neosansproboldit.OTF");
+}
+@font-face {
+  font-family:"neo sans pro italic" ;
+  src:url("fonts/359095678-neosansproitalic.OTF");
+}
+@font-face {
+  font-family:"neo sans pro light" ;
+  src: url("fonts/359095683-neosansprolight.OTF");
+}
+@font-face {
+  font-family:"neo sans pro light it" ;
+  src:url("fonts/359095684-neosansprolightit.OTF");
+}
+@font-face {
+  font-family:"neo sans pro med it" ;
+  src: url("fonts/359095685-neosanspromedit.OTF");
+}
+@font-face {
+  font-family:"neo sans pro medium" ;
+  src: url("fonts/359095689-neosanspromedium.OTF");
+}
+@font-face {
+  font-family:"neo sans pro regular" ;
+  src:url("fonts/359095696-neosansproregular.OTF");
+}
+@font-face {
+  font-family:"neo sans pro ult it" ;
+  src: url("fonts/359095700-neosansproultit.OTF");
+}
+@font-face {
+  font-family:"neo sans pro ultra" ;
+  src: url("fonts/359095704-neosansproultra.OTF");
+}
+@font-face {
+  font-family:"arial" ;
+  src: url("fonts/359095760-arial.ttf");
+}
+@font-face {
+  font-family:"arial bd" ;
+  src:url("fonts/359095768-arialbd.ttf") ;
 }
 
 .top-bar {
-    max-width: 100%;
-    background-color: #fdd800;
-    padding: 2%;
-    position: relative;
+  background-color: #fdd800;
+  padding:20px 30px;
 }
-
 .contact-info {
-    position: absolute;
-    top: 3%;
-    right: 3%;
-    color: #3d0e91;
-
+ display:flex;
+ justify-content: end;
+ gap:15px;  
+}
+.contact-info a{
+color: #3d0e91;
+text-decoration:none;
+font-size:20px;
 }
 
 .fullimage {
-    background: url(img/0/top-banner.png) no-repeat;
-    min-height: 80vh;
-    background-size: cover;
+  background: url(img/0/top-banner.png) no-repeat;
+  height:100vh;
+  background-size:auto;
 }
-
 .context {
-    padding-top: 8%;
-    font-size: 5em;
-    color: #3d0e91;
-    max-width: 40%;
-}
+  padding-top: 8%;
+  font-size: 4em;
+  color: #3d0e91;
+  max-width: 40%;
+  font-family:"neo sans pro black" ;
 
+}
 .knowmore {
-    background-color: #fdd800;
-    text-decoration: none;
-    font-size: 3em;
-    color: black;
-    padding: 10px 40px;
-    border-radius: 50px;
-    box-shadow: 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  background-color: #fdd800;
+  text-decoration: none;
+  font-size: 3em;
+  color: black;
+  padding: 10px 40px;
+  border-radius: 35px;
+  box-shadow: 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  border: none;
+  font-family:"neo sans pro bold" ;
 }
-
-@media screen and (max-width:768px) {
-    .contact-info {
-        display: none;
-    }
-
-    .scolage-logo {
-        display: flex;
-        justify-content: space-around;
-    }
-
-    .fullimage {
-        background: none;
-        height: 0;
-
-    }
-
-    .context {
-        font-size: 3em;
-        max-width: 100%;
-        text-align: center;
-    }
-
-    .knowmore {
-        font-size: 2em;
-        margin-left: 25%;
-        margin-right: 25%;
-
-    }
-
-    .mobile-image {
-        background-image: url(img/0/top-banner-mobile.png);
-        height: 100vh;
-        background-repeat: no-repeat;
-        background-size: contain;
-        margin: 0 5%;
-        margin-top: -70%;
-    }
-
-
-
-}
-
 .section-2 {
-    background: url(img/doodle.png) no-repeat;
-    height: auto;
+  background: url(img/doodle.png) no-repeat;
+  height: auto;
+  padding:0 20%;
 }
-
 .home-logo {
-    display: flex;
-    justify-content: center;
+  display: flex;
+  justify-content: center;
 }
-
 .home-logo-1 {
-    padding-top: 5%;
-    opacity: 0.4;
+  opacity: 0.4;
 }
-
 .information {
-
-    width: 100%;
-    margin: 0 auto;
-    text-align: center;
-    font-weight: bold;
-    line-height: 4em;
+  margin: 0 auto;
+  text-align: center;
+  font-weight: bold;
+  line-height: 4em;
 }
-
 .info1 {
-    font-size: 3em;
-    color: #3d0e91;
-
+  font-size: 2em;
+  color: #3d0e91;
+font-family:"arial bd" ;
 }
-
 .info1 span {
-    color: #fdd800;
+  color: #fdd800;
 }
-
-#grad1 {
-    height:10px;
-    width: 4%;
-    background-image: linear-gradient(to right, #3d0e91, yellow);
-    margin: 0 auto;
-    text-align: center;
-    margin-bottom:2%;
+#gradient {
+  height: 10px;
+  width: 4%;
+  background-image: linear-gradient(to right, #3d0e91, yellow);
+  margin: 0 auto;
+  text-align: center;
+  margin-bottom: 2%;
 }
-
-#grad1 p {
-    display: none;
+.info2 {
+  font-size: 1.5em;
+  margin: 0 auto;
+  text-align: center;
+  letter-spacing:2px;
+  font-family:"arial" ;
 }
-.info2{
-    font-size:2em;
-     margin: 0 auto;
-    text-align: center;
-    width:50%;
-    line-height:1em;
-    
-}
-.yellow-box-1,.yellow-box-2{
+.yellow-box-1{
   display: flex;
   justify-content: center;
   align-items: center;
-  gap:20px;
-  margin-top:20px;
-  
+  gap:25px;
+  flex-wrap:wrap;
+  margin-top: 40px;
 }
-.box{
+.box {
   background-color: #fdd800;
   text-align: center;
-  padding: 20px;
-  width:25%;
+  padding: 25px 25px;
+  width:475px;
 }
-.sentence{
-    width:60%;
-    font-size:20px;
-    margin: 0 auto;
-    text-align: center;
+.sentence {
+  font-size: 20px;
+  margin: 0 auto;
+  text-align: center;
+  padding:0 50px;
+  font-family:"arial" ;
 }
-.register-now{
-   
-    background-color:#3d0e91;
-    color:#fdd800;
-    width:30%;
-    border-radius:20px;
-    
-}
-.button-type{
+.button-type {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding:50px;
+  padding: 50px;
   text-align: center;
 }
-.button-type button{
-  background-color:#6A1B9A;
-  border-radius: 13px;
-  color:#fdd800;
+.button-type button {
+  background-color: #5d2fa1;
+  border-radius: 10px;
+  color: #fdd800;
   padding: 13px;
   border: none;
-  padding:20px 50px;
-  font-size:20px;
+  padding: 10px 50px;
+  font-size: 30px;
 }
-.scolage{
+.scolage1 {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap:10px;
-  margin-top:20px;
+  gap: 10px;
   text-align: center;
-  background-image: linear-gradient(to bottom,white,#a682cc);
+  background-image: linear-gradient(to bottom, white, #a682cc);
 }
-.scolage-heading{
+.scolage-heading {
   font-size: 36px;
   font-weight: bold;
   color: #5f259f;
-  
+  font-family:"arial bd" ;
 }
 .board-info {
-  font-family: "Italic, bold, sans-serif";
-  font-size:30px;
+ font-family:"neo sans pro italic" ;
+  font-size: 30px;
   margin: 0 auto;
   text-align: center;
-  max-width:30%;
-  margin-bottom:2%;
-
+  margin-bottom: 2%;
 }
-.paragraph{
+.paragraph {
   font-size: 25px;
   margin: 0 auto;
   text-align: center;
-  max-width:50%;
+  max-width:60%;
   color: #5f259f;
-  margin-bottom:2%;
-
+  margin-bottom: 2%;
+ font-family:"arial" ;
 }
-.templates,.templates1{
+.templates
+ {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap:20px;
-  margin-top:20px;
-
+  gap: 20px;
+  margin-top: 20px;
 }
-.inner-template{
+.inner-templates {
   text-align: center;
   padding: 10px;
+   
 }
-@media screen and (max-width:768px) {
-    .section-2{
-        margin-top:-45%;
-    }
-     .yellow-box-1{
-        display:flex;
-        flex-direction:column;
-        
-    }
-    .yellow-box-2{
-        display:flex;
-        flex-direction:column;
-    }
-    .box{
-        width:100%;
-    }
-     .board-info{
-        max-width:100%;
-    }
-    .paragraph{
-        max-width:100%;
-    }
-    .templates {
-        display:flex;
-        flex-direction:column;
-    }
-    .templates1{
-        display:flex;
-        flex-direction:column;
-    }
-
-
-
+.inner-templates p{
+  font-family:"arial" ;
 }
-.section-3{
-    background: url(img/doodle.png) no-repeat;
-    height: 100vh;
+
+.section-4 {
+  background: url(img/doodle.png) no-repeat;
+  padding: 0 20%;
 }
-.scolage-work{
+.scolage-work {
   font-size: 36px;
   font-weight: bold;
   color: #5f259f;
   margin: 0 auto;
-    text-align: center;
+  text-align: center;
+  font-family:"arial bd" ;
 }
-.simple-steps{
-font-size:30px;
+.simple-steps {
+  font-size: 30px;
   margin: 0 auto;
   text-align: center;
+  margin-bottom: 1%;
+  font-family:"neo sans pro italic" ;
+}
+.cards{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.head {
+  background-color: #d6bcf1;
+  padding: 5px 10px;
+ }
+.search-college {
+  text-align: left;
+  color: #5f259f;
+  font-size: 30px;
+  font-family:"arial bd" ;
+}
+.browse-through {
+  font-size: 25px;
+  text-align: left;
+  max-width: 80%;
+  font-family:"arial";
+}
+.card-1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row-reverse;
+}
+.head-1 {
+  background-color: #fdd800;
+  padding: 5px 10px;
+}
+.ellipse {
+  background: linear-gradient(to bottom, white, #a682cc);
+  padding:50px 20%;
+}
+.ellipse-content {
+  display: flex;
+  justify-content: center;  
+  align-items: flex-start;  
+  gap: 40px;                
+  max-width: 1200px;
+  margin: 0 auto;           
+  flex-wrap: wrap;          
+}
+.ellipse-1 {
+  text-align: center;
+max-width: 350px; 
+  min-width: 250px; 
+}
+.ellipse-image img {
+  background-color: #5f259f;
+  border-radius: 50%;
+  padding: 20px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+.ellipse-info-1 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  font-family:"arial bd" ;
+}
+.ellipse-info-2 {
+  font-size: 18px;
+  color: #5f259f;
+  margin: 0 auto;
+  line-height: 1.5;
+  font-family:"arial" ;
+}
 
-  margin-bottom:1%;
+.section-5 {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+  background-image: url(img/doodle.png);
 }
-.card{
-   display:flex;
-   justify-content:center;
-  
+.slide-images {
+  display: flex;
+  gap: 50px;
+}
+.success-story {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  background-image: linear-gradient(to bottom, white, #a682cc);
+}
+.message {
+  margin-top: 30px;
+  margin-bottom: 20px;
+  width: 40%;
+  text-align: center;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+.message p {
+  color: #6A1B9A;
+  font-size: 1.5em;
+  font-family:"arial" ;
+}
+.message h2 {
+  font-size: 1.5em;
+  font-family:"arial" ;
 }
 
-.head{
-    background-color:#d6bcf1;
-    max-height:180px;
-    margin-top:8%;
-    padding:5px 10px;
-    width:30%;
-   
+.section-6 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(rgba(255, 255, 255, 0.9) 80%,
+              rgba(95, 37, 159, 0.8) 20%),url(img/doodle.png);
+  background-size: cover;
+  padding: 60px 20px;
 }
-.search-college{
-    text-align: left;
-    color:#5f259f;
-    font-size:30px;
+.registration-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  max-width: 1200px;
+  width: 100%;
+  margin: auto;
 }
-.browse-through{
-    font-size:25px;
-    text-align:left;
+.registration-image {
+  max-width: 600px;
+ 
+}
+.registration-form1 {
+  flex:1;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.3);
+}
+.registration-form1 input,
+.registration-form1 select,
+.registration-form1 textarea {
+  width: 80%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  background-color: #e6e6e6;
+}
+.registration-form1 input::placeholder {
+  color: #000;
+}
+.registration-form1 input:focus {
+  border: 1px solid #000;
+  outline: none;
+}
+.registration-note {
+  font-size: 15px;
+  margin: 15px 0;
+  color: #333;
+  line-height: 1.5;
+  font-family:"arial" ;
+}
+.registration-note span {
+  font-weight: bold;
+  color: #5a2ca0;
+}
+.registration-btn {
+  display: inline-block;
+  background: #f7b801;
+  color: #000;
+  font-weight: 700;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 30px;
+  font-size: 16px;
+}
+.registration-btn:hover {
+  background: #e6a700;
+}
+@media screen and (max-width:768px) {
+  .contact-info {
+    display: none;
+  }
+  .scolage-logo {
+    display: flex;
+    justify-content: space-around;
+  }
+  .scolage-logo img{
+    max-width: 350px;
+  }
+ .fullimage {
+    background: none;
+    height: 0%;
+}
+.context {
+    font-size: 40px;
+    max-width:100%;
+    text-align: center;
+  }
+.knowmore {
+    font-size: 40px;
+    margin:0 25%;
+}
+   .mobile-image {
+    background-image: url(img/0/top-banner-mobile.png);
+    margin-top: 2%;
+    height:85vh;
+    background-repeat: no-repeat;
+    background-size: contain;
+    justify-content: center;
+    }
+    .yellow-box-1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 600px;
+}
+  .board-info{
+    font-size: 1rem;
+  }
+.templates {
+    display: flex;
+    flex-direction: column;
+  }
+  .box{
     max-width:80%;
-}
-.card-1{
-   display:flex;
-   justify-content:center;
-   flex-direction:row-reverse;
-  
-}
-.head-1{
-    background-color:#fdd800;
-    max-height:180px;
-    margin-top:8%;
-    padding:5px 10px;
-    width:30%;
-}
+  }
+  .card {
+   display: block;
+  }
+  .card img,.card-1 img{
+    width: 100%;
+  }
+  .cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+.head {
+    margin-top: -2px;
+  }
+.card-1 {
+    display: block;
+  }
+.head-1 {
+    margin-top: -2px;
+  }
 .ellipse{
-    background-image: linear-gradient(to bottom,white,#a682cc);
-    
-    display:flex;
-    justify-content: space-between;
-    margin-top:10%;
+  display:flex;
+  justify-content:center;
 }
-.ellipse-1{
-    max-width:80%;
-    margin: 0 auto;
-  text-align: center;
+  .ellipse-content {
+    display: flex;
+    flex-direction: column;
+  }
+
+    .info1 {
+    width: 90%;
+  }
+  html,body{
+    overflow-x:hidden ;
+  }
+  .slide-images {
+    display: flex;
+    flex-direction: column;
+  }
+  .registration-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px; 
+  }
+  .registration-image {
+    max-width: 220px; 
+    margin-bottom: 20px;
+  }
+  .registration-form1 {
+    width: 100%;
+    padding: 20px 5px; 
+  }
+  .registration-form1 input,
+  .registration-form1 select,
+  .registration-form1 textarea {
+    width: 80%; 
+  }
 }
-.ellipse-image img{
-    background-color:#5f259f;
-    border-radius:50%;
-    padding:20px;
-    margin: 0 auto;
-  text-align: center;
-  max-width:80%;
-    
-}
-.ellipse-info-1{
-    font-size:30px;
-    margin: 0 auto;
-  text-align: center;
-  max-width:100%;
-    
-}
-.ellipse-info-2{
-    font-size:20px;
-    color:#5f259f;
-     margin: 0 auto;
-  text-align: center;
-  max-width:70%;
-  margin-bottom:15%;
-}
-.ellipse-content{
-    max-width:70%;
-    display:flex;
-    margin: 0 auto;
-  text-align: center;
-}
-
-
-
-
-
-
